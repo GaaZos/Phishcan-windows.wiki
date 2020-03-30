@@ -22,4 +22,4 @@ click on install.exe
 2. Click on Developer mode
 ### Now you are fully ready to Run
 
-Donate 👍 at [here]](https://paypal.me/indiatechyoutube)
+Donate 👍 at [here](https://paypal.me/indiatechyoutube)
