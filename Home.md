@@ -22,4 +22,4 @@ click on install.exe
 2. Click on Developer mode
 ### Now you are fully ready to Run
 
-Donate 👍 at [here](https://paypal.me/indiatechyoutube)
+<noscript><a href="https://paypal.me/indiatechyoutube"><img alt="Donate 👍 using Paypal" src="https://www.paypalobjects.com/webstatic/mktg/Logo/pp-logo-200px.png"></a></noscript>
